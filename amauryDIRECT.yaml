@@ -2,6 +2,7 @@ payload:
   # personal rules
   - '+.amaury.eu.org'
   - '+.dl.playstation.net'
+  - '+.dl.playstation.com'
   - '+.cloudfront.net'
   - '+.utorrent.com'
   - '+.tesla.com'
