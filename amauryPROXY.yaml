@@ -47,3 +47,4 @@ payload:
   - '+.githubcopilot.com'
   - '+.copilot-proxy.githubusercontent.com'
   - '+.copilot-workspace.githubnext.com'
+  - '+.cr.m365copilotapp.svc.cloud.microsoft'
