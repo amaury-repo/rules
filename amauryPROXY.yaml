@@ -18,4 +18,14 @@ payload:
   - '+.16k.club'
   - '+.10086.click'
   - '+.cors.lol'
-  
+  # Copilot
+  - '+.copilot.microsoft.com'
+  - '+.copilot.cloud.microsoft'
+  - '+.m365.cloud.microsoft'
+  - '+.edgeservices.bing.com'
+  - '+.sydney.bing.com'
+  - '+.bing.com'
+  - '+.login.microsoftonline.com'
+  - '+.login.live.com'
+  - '+.substrate.office.com'
+  - '+.aria.microsoft.com'
