@@ -1,18 +1,26 @@
 payload:
-  # Office 安装与更新 CDN
+  # Office CDN
   - '+.officecdn.microsoft.com'
   - '+.officecdn-microsoft-com.akamaized.net'
   - '+.officecdn.microsoft.com.edgesuite.net'
+  - '+.officeclient.microsoft.com'
   - '+.msocdn.com'
 
-  # Windows 系统更新与驱动下载 CDN
+  # Windows Update
   - '+.windowsupdate.com'
-  - '+.update.microsoft.com'
   - '+.download.windowsupdate.com'
   - '+.download.microsoft.com'
-  - '+.wustat.windows.com'
-  - '+.ntservicepack.microsoft.com'
   - '+.delivery.mp.microsoft.com'
+  - '+.dl.delivery.mp.microsoft.com'
+  - '+.emdl.ws.microsoft.com'
+  - '+.ntservicepack.microsoft.com'
 
-  # Microsoft Store（微软商店应用下载与更新）
+  # Microsoft Store
   - '+.storeedgefd.dsx.mp.microsoft.com'
+  - '+.displaycatalog.mp.microsoft.com'
+  - '+.store-images.microsoft.com'
+  - '+.store-images.s-microsoft.com'
+
+  # OneDrive
+  - '+.onedrive.live.com'
+  - '+.storage.live.com'
