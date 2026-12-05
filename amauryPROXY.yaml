@@ -19,6 +19,7 @@ payload:
   - '+.10086.click'
   - '+.cors.lol'
   # Copilot
+  - '+.copilot.com'
   - '+.copilot.microsoft.com'
   - '+.copilot.cloud.microsoft'
   - '+.m365.cloud.microsoft'
