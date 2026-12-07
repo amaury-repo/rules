@@ -66,4 +66,6 @@ payload:
 
   # banmaapp
   - '+.banmaapp.com'
-  
+
+  # ad
+  - '+.anythinktech.com'
