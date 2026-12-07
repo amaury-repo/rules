@@ -28,6 +28,7 @@ payload:
     # microsoft
   - '+.g.live.com'
   - '+.edge.microsoft.com'
+  - '+.www.bing.com'
 
     # cloudflare
   - '+.a.nel.cloudflare.com'
