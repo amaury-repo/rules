@@ -18,6 +18,7 @@ payload:
   # certificate
   - '+.lencr.org'
   - '+.digicert.com'
+  - '+.globalsign.com'
 
   # dns
   - '+.nip.io'
