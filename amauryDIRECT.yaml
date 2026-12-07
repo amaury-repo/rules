@@ -65,6 +65,9 @@ payload:
   # cloudflare
   - '+.cloudflare.com'
 
+  # motoagent
+  - '+.motoagent.net'
+
   # alibaba
   - '+.aliapp.org'
 
