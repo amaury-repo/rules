@@ -24,3 +24,14 @@ payload:
   
     # apple
   - '+.push.apple.com'
+
+    # microsoft
+  - '+.g.live.com'
+  - '+.edge.microsoft.com'
+
+
+
+
+
+
+  
