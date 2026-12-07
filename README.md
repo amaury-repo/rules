@@ -6,6 +6,7 @@
 
 - [`amauryDIRECT.yaml`](amauryDIRECT.yaml)：自定义直连域名。
 - [`amauryPROXY.yaml`](amauryPROXY.yaml)：自定义代理域名。
-- [`rule/核查结果-2026-12-07.md`](rule/核查结果-2026-12-07.md)：自定义规则与相关规则集的域名重叠及策略核查记录。
+- [`rule/rule-audit.md`](rule/rule-audit.md)：自定义规则与相关规则集的域名重叠及策略核查记录。
 
 这些是个人使用的补充规则，不代表对所有网络、地区或节点都适用。节点可用性、域名解析和下载站点策略可能变化，调整前应结合当前网络和实际节点测试。
+
