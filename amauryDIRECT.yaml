@@ -67,5 +67,8 @@ payload:
   # banmaapp
   - '+.banmaapp.com'
 
+  # voip
+  - '+.voipstunt.com'
+
   # ad
   - '+.anythinktech.com'
