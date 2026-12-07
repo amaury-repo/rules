@@ -9,36 +9,40 @@ payload:
   # milkywayidle
   - '+.milkywayidlecn.com'
 
-  # milkywayidle
-  - '+.weather-in-calendar.com'
-  - '+.metowolf.com'
-
   # bytedance
   - '+.byteintlapi.com'
+
+  # certificate
+  - '+.lencr.org'
 
   # dns
   - '+.nip.io'
   - '+.sslip.io'
 
-    # conviva
+  # conviva
   - '+.conviva.com'
   
-    # chinag
+  # chinag
   - '+.rockey-repo.org'
   
-    # apple
+  # apple
   - '+.apple.com'
   - '+.icloud.com'
 
-    # microsoft
+  # apple calendar
+  - '+.weather-in-calendar.com'
+  - '+.metowolf.com'
+
+  # microsoft
   - '+.live.com'
   - '+.microsoft.com'
   - '+.bing.com'
+  - '+.office.com'
 
-    # cloudflare
+  # cloudflare
   - '+.cloudflare.com'
 
-    # posthog
+  # posthog
   - '+.posthog.com'
 
 
