@@ -11,6 +11,7 @@ payload:
   
   # bytedance
   - '+.byteintlapi.com'
+  - '+.snssdk.com'
 
   # dns
   - '+.nip.io'
