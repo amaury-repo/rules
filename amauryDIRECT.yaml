@@ -10,7 +10,8 @@ payload:
   - '+.milkywayidlecn.com'
 
   # bytedance
-#  - '+.byteintlapi.com'
+  - '+.byteintlapi.com'
+  - '+.dola.com'
 
   # certificate
   - '+.lencr.org'
