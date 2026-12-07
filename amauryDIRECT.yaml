@@ -49,6 +49,9 @@ payload:
   - '+.office.com'
   - '+.skype.com'
 
+  # ublockorigin
+  - '+.ublockorigin.pages.dev'
+
   # google
   - '+.android.com'
 
