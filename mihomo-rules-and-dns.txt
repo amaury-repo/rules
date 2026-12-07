@@ -1,0 +1,108 @@
+Mihomo 规则列表与 DNS 分流建议
+================================
+
+用途：根据目前确认的“国内有可用节点/国内可直连资源走 DIRECT，其余走代理”目标整理；广告规则必须 DIRECT，以支持游戏广告领奖励。以下为建议片段，不是对当前运行中完整配置的替换。仓库里的 amauryDIRECT.yaml、amauryPROXY.yaml 保持不变。
+
+一、rules（按顺序合并到 Mihomo 配置）
+--------------------------------------
+rules:
+  # VPS 固定直连
+  - IP-CIDR,210.87.110.148/32,DIRECT,no-resolve
+
+  # 内网（可选；不需要内网直连时，删除这两条）
+  - GEOIP,private,DIRECT,no-resolve
+  - GEOSITE,private,DIRECT
+
+  # QUIC：非中国目标的 UDP/443 拒绝，保留原有规则
+  - AND,((DST-PORT,443),(NETWORK,udp),(NOT,((GEOSITE,cn)))),REJECT
+  - AND,((DST-PORT,443),(NETWORK,udp),(NOT,((GEOIP,cn,no-resolve)))),REJECT
+
+  # BitTorrent 端口直连，保留原有规则
+  - SRC-PORT,16881,DIRECT
+  - DST-PORT,16881,DIRECT
+  - SRC-PORT,6881-6889,DIRECT
+  - DST-PORT,6881-6889,DIRECT
+
+  # 自定义规则：维持仓库当前代理优先顺序
+  - RULE-SET,amauryPROXY,PROXY
+  - RULE-SET,amauryDIRECT,DIRECT
+
+  # 广告：必须 DIRECT，勿改为 REJECT
+  - GEOSITE,category-ads-all,DIRECT
+  - RULE-SET,adBlock,DIRECT
+
+  # 明确走代理的服务
+  - GEOSITE,youtube,PROXY
+  - GEOSITE,disney,LisaHost
+  - GEOSITE,netflix,LisaHost
+  - GEOSITE,bahamut,PROXY
+  - GEOSITE,spotify,PROXY
+  - GEOSITE,github,PROXY
+  - GEOSITE,openai,PROXY
+  - GEOSITE,google,PROXY
+  - GEOSITE,google-cn,PROXY
+  - GEOSITE,twitter,PROXY
+  - GEOSITE,facebook,PROXY
+  - GEOSITE,telegram,PROXY
+  - GEOSITE,ehentai,PROXY
+  - GEOSITE,playstation,PROXY
+  - GEOSITE,pixiv,PROXY
+  - GEOSITE,cloudflare,PROXY
+
+  # 中国区/中国分类直连（不再用 apple、microsoft、steam、onedrive 泛分类直连）
+  - GEOSITE,apple-cn,DIRECT
+  - GEOSITE,microsoft@cn,DIRECT
+  - GEOSITE,steam@cn,DIRECT
+  - GEOSITE,category-games@cn,DIRECT
+  - GEOSITE,cn,DIRECT
+
+  # 非中国目标走代理
+  - GEOSITE,category-scholar-!cn,PROXY
+  - GEOSITE,geolocation-!cn,PROXY
+
+  # IP 规则（保留原有策略）
+  - GEOIP,disney,LisaHost,no-resolve
+  - GEOIP,netflix,LisaHost,no-resolve
+  - GEOIP,telegram,PROXY,no-resolve
+  - GEOIP,google,PROXY,no-resolve
+  - GEOIP,twitter,PROXY,no-resolve
+  - GEOIP,facebook,PROXY,no-resolve
+  - GEOIP,fastly,PROXY,no-resolve
+  - GEOIP,cloudflare,PROXY,no-resolve
+  - GEOIP,cn,DIRECT,no-resolve
+
+  # 兜底
+  - MATCH,PROXY
+
+二、DNS nameserver-policy
+-------------------------
+按用户之前给出的 YAML 样式，使用阿里 DNS 解析自定义直连规则和上述直连 GeoSite 分类：
+
+dns:
+  nameserver-policy:
+    "rule-set:amauryDIRECT":
+      - 223.5.5.5
+      - 223.6.6.6
+    "rule-set:adBlock":
+      - 223.5.5.5
+      - 223.6.6.6
+    "geosite:category-ads-all,apple-cn,microsoft@cn,steam@cn,category-games@cn,cn":
+      - 223.5.5.5
+      - 223.6.6.6
+
+如启用 private 内网直连并希望其查询也走阿里 DNS，将 private 加入 GeoSite policy：
+    "geosite:category-ads-all,private,apple-cn,microsoft@cn,steam@cn,category-games@cn,cn":
+      - 223.5.5.5
+      - 223.6.6.6
+
+DNS policy 只指定查询服务器，不能保证解析结果一定是中国 IP。不要将 geolocation-!cn 或其他代理分类放入这组阿里 DNS policy。
+
+三、类别调整摘要
+----------------
+保留/采用：category-ads-all（DIRECT）、apple-cn、microsoft@cn、steam@cn、category-games@cn、cn（DIRECT）；自定义 amauryDIRECT、amauryPROXY 继续使用。
+移除泛分类直连：apple、microsoft、steam、onedrive。private 仅在需要私网/内网直连时启用。非中国兜底仍由 geolocation-!cn 和 MATCH,PROXY 处理。
+
+规则类别名称参考 MetaCubeX 官方仓库 README 示例：
+https://github.com/MetaCubeX/meta-rules-dat/blob/master/README.md
+DNS 配置语法参考 Mihomo 官方文档：
+https://wiki.metacubex.one/config/dns/#nameserver-policy
