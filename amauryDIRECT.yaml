@@ -32,7 +32,7 @@ payload:
     # cloudflare
   - '+.a.nel.cloudflare.com'
 
-    # pushhog
+    # posthog
   - '+.posthog.com'
 
 
