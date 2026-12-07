@@ -15,6 +15,9 @@ payload:
   - '+.snssdk.com'
   - '+.kuaishouzt.com'
 
+  # jd
+  - '+.jddebug.com'
+
   # certificate
   - '+.lencr.org'
   - '+.digicert.com'
