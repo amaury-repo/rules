@@ -51,3 +51,6 @@ payload:
   # posthog
   - '+.posthog.com'
 
+  # banmaapp
+  - '+.banmaapp.com'
+  
