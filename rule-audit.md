@@ -47,12 +47,13 @@
 
 这 7 项若从自定义直连表删除，会先命中前面的代理站点集，后面的 `cn` DIRECT 来不及生效。
 
-## 其余保留为自定义 `DIRECT`：64 项
+## 国内 CDN 状态待核验：64 项
 
-这些条目在已提供并核对的后续规则中，没有覆盖其完整域名范围的 DIRECT 替代规则，也未列入 `geolocation-!cn` 重叠项；先按当前自定义配置保留直连。清单本身不能证明每个域名实际部署国内 CDN：
+规则顺序能确定它们当前命中自定义 `DIRECT`，但现有规则文件及对话证据不足以证明它们是否有国内 CDN。不能把“当前设为直连”误当成“已确认有国内 CDN”。逐项核实前，不应标为最终直连白名单；按你的目标，确认有国内 CDN/国内可用下载后才保留 `DIRECT`，确认没有则移除自定义 `DIRECT`，由后续规则/最终 `MATCH,PROXY` 走节点：
 
 `amaury.eu.org`, `utorrent.com`, `open-meteo.com`, `notateslaapp.com`, `rockey-repo.org`, `hostloc.net`, `adanxing.com`, `mmstat.com`, `gepush.com`, `igexin.com`, `umsns.com`, `aiclk.com`, `miaozhen.com`, `1rtb.com`, `kskwai.com`, `aliapp.org`, `kuaishouzt.com`, `synocommunity.com`, `voipraider.com`, `listary.com`, `ati.com`, `effirst.com`, `tanx.com`, `mob.com`, `dutils.com`, `homeplus.net.tw`, `ooklaserver.net`, `cdnst.net`, `webtest.net`, `1panel.top`, `nmketang.com`, `dumanwu.com`, `banmaapp.com`, `hack.chat`, `milkywayidlecn.com`, `netron.app`, `zyooo.com`, `siemens.com`, `rumdash.io`, `lockincomp.com`, `playanypage.com`, `tingyun.com`, `ampaeservices.com`, `pop2me.com`, `globalsign.com`, `shiyifacaisalzc.com`, `kongregate.com`, `play2048.co`, `equateplus.com`, `lancens.com`, `wangmoyu.com`, `toto.im`, `bootcdn.net`, `ymmiyun.com`, `xfztgxt.com`, `mcsmanager.com`, `139ylh.com`, `snssdk.com`, `ubixioe.com`, `tanwuya.com`, `qnapdemo.com`, `aizhantj.com`, `sztbkj.com`, `joyso.ai`
 
 ## 汇总
 
-91 项现有自定义直连域名：删除 20 项、保留 71 项（7 项用于压过更早的代理规则，另 64 项维持现有直连意图）。此处只更新处理清单，未修改 `amauryDIRECT.yaml`；如需真正按建议调整，需另行修改该 YAML。
+91 项当前自定义直连域名：确定可从 DIRECT 移除 20 项；7 项必须保留作更早 PROXY 规则的直连例外；其余 64 项的国内 CDN 状态未知，须逐项核实后决定 DIRECT/PROXY。此处只更新处理清单，未修改 `amauryDIRECT.yaml`。
+
