@@ -9,3 +9,13 @@ payload:
   # milkywayidle
   - '+.milkywayidlecn.com'
   
+  # bytedance
+  - '+.byteintlapi.com'
+
+  # dns
+  - '+.nip.io'
+  - '+.sslip.io'
+
+    # conviva
+  - '+.conviva.com'
+  
