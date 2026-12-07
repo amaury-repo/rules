@@ -16,6 +16,7 @@ payload:
 
   # certificate
   - '+.lencr.org'
+  - '+.digicert.com'
 
   # dns
   - '+.nip.io'
