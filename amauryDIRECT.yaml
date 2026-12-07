@@ -8,7 +8,11 @@ payload:
 
   # milkywayidle
   - '+.milkywayidlecn.com'
-  
+
+  # milkywayidle
+  - '+.weather-in-calendar.com'
+  - '+.metowolf.com'
+
   # bytedance
   - '+.byteintlapi.com'
 
@@ -23,16 +27,16 @@ payload:
   - '+.rockey-repo.org'
   
     # apple
-  - '+.push.apple.com'
+  - '+.apple.com'
   - '+.icloud.com'
 
     # microsoft
-  - '+.g.live.com'
-  - '+.edge.microsoft.com'
-  - '+.www.bing.com'
+  - '+.live.com'
+  - '+.microsoft.com'
+  - '+.bing.com'
 
     # cloudflare
-  - '+.a.nel.cloudflare.com'
+  - '+.cloudflare.com'
 
     # posthog
   - '+.posthog.com'
