@@ -2,6 +2,10 @@ payload:
   # personal
   - '+.amaury.eu.org'
 
-  # playStation download
+  # playStation
   - '+.dl.playstation.net'
   - '+.dl.playstation.com'
+
+  # milkywayidle
+  - '+.milkywayidlecn.com'
+  
