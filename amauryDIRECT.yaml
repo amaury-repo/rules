@@ -13,6 +13,7 @@ payload:
   - '+.byteintlapi.com'
   - '+.dola.com'
   - '+.snssdk.com'
+  - '+.kuaishouzt.com'
 
   # certificate
   - '+.lencr.org'
