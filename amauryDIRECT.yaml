@@ -1,7 +1,7 @@
 payload:
-  # 个人域名
+  # personal
   - '+.amaury.eu.org'
 
-  # Sony PlayStation
+  # playStation download
   - '+.dl.playstation.net'
   - '+.dl.playstation.com'
