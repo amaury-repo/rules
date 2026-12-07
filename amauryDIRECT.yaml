@@ -67,6 +67,9 @@ payload:
   # posthog
   - '+.posthog.com'
 
+  # bluestacks
+  - '+.bluestacks.com'
+
   # banmaapp
   - '+.banmaapp.com'
 
