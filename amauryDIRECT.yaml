@@ -45,6 +45,7 @@ payload:
   - '+.metowolf.com'
 
   # microsoft
+  - '+.windows.com'
   - '+.live.com'
   - '+.microsoft.com'
   - '+.bing.com'
@@ -65,8 +66,8 @@ payload:
   # cloudflare
   - '+.cloudflare.com'
 
-  # motoagent
-  - '+.motoagent.net'
+  # geekuninstaller
+  - '+.geekuninstaller.com'
 
   # alibaba
   - '+.aliapp.org'
