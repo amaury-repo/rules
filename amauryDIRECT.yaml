@@ -29,7 +29,8 @@ payload:
   - '+.g.live.com'
   - '+.edge.microsoft.com'
 
-
+    # cloudflare
+  - '+.a.nel.cloudflare.com'
 
 
 
