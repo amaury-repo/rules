@@ -1,72 +1,184 @@
 payload:
-  # 用户自有服务：个人域名及家中服务器入口，按用户说明保留 DIRECT。
-  - '+.amaury.eu.org' # Amaury 的个人域名；包含 homepage.amaury.eu.org 与家中服务器入口，不是企业域名
-  # PlayStation 下载域名：保留为 DIRECT 例外，避免被前置 PlayStation PROXY 规则抢先匹配。
-  - '+.dl.playstation.net' # Sony Interactive Entertainment / PlayStation 下载服务
-  - '+.dl.playstation.com' # Sony Interactive Entertainment / PlayStation 下载服务
-  # Cloudflare 相关直连例外：按既有规则顺序覆盖前置 Cloudflare PROXY 规则。
-  - '+.cloudflareperf.com' # Cloudflare
-  - '+.cloudflare-cn.com' # Cloudflare
-  - '+.cf-ns.com' # Cloudflare
-  - '+.cf-ns.net' # Cloudflare
-  - '+.cf-ns.tech' # Cloudflare
-  # 以下域名未能核实母公司或中国大陆 CDN；暂时维持原 DIRECT，避免以缺乏证据为由误改。
-  - '+.utorrent.com' # uTorrent / BitTorrent；大陆 CDN 未确认
-  - '+.open-meteo.com' # Open-Meteo；大陆 CDN 未确认
-  - '+.notateslaapp.com' # Not a Tesla App；大陆 CDN 未确认
-  - '+.rockey-repo.org' # 母公司及大陆 CDN 未确认
-  - '+.adanxing.com' # 母公司及大陆 CDN 未确认
-  - '+.mmstat.com' # 小米统计服务；大陆 CDN 未确认
-  - '+.gepush.com' # 个推相关服务；大陆 CDN 未确认
-  - '+.igexin.com' # 每日互动股份有限公司（个推）服务；大陆 CDN 未确认
-  - '+.umsns.com' # 母公司及大陆 CDN 未确认
-  - '+.aiclk.com' # 母公司及大陆 CDN 未确认
-  - '+.miaozhen.com' # 母公司及大陆 CDN 未确认
-  - '+.1rtb.com' # 母公司及大陆 CDN 未确认
-  - '+.kskwai.com' # 母公司及大陆 CDN 未确认
-  - '+.aliapp.org' # 母公司及大陆 CDN 未确认
-  - '+.kuaishouzt.com' # 快手相关域名；大陆 CDN 未确认
-  - '+.synocommunity.com' # SynoCommunity；与群晖 Synology 社区相关，母公司关系未确认
-  - '+.voipraider.com' # VoipRaider；大陆 CDN 未确认
-  - '+.effirst.com' # ICP 备案主体为广州市动景计算机科技有限公司；大陆 CDN 未确认
-  - '+.tanx.com' # TANX（阿里巴巴广告交易平台）；大陆 CDN 节点有公开资料佐证
-  - '+.mob.com' # 母公司及大陆 CDN 未确认
-  - '+.dutils.com' # 母公司及大陆 CDN 未确认
-  - '+.homeplus.net.tw' # 母公司及大陆 CDN 未确认
-  - '+.ooklaserver.net' # Ookla 测速服务；大陆 CDN 未确认
-  - '+.cdnst.net' # 母公司及大陆 CDN 未确认
-  - '+.webtest.net' # 母公司及大陆 CDN 未确认
-  - '+.1panel.top' # 杭州飞致云信息科技有限公司（1Panel）；大陆 CDN 未确认
-  - '+.nmketang.com' # 母公司及大陆 CDN 未确认
-  - '+.dumanwu.com' # 母公司及大陆 CDN 未确认
-  - '+.banmaapp.com' # 母公司及大陆 CDN 未确认
-  - '+.hack.chat' # Hack.Chat；大陆 CDN 未确认
-  - '+.milkywayidlecn.com' # Milky Way Idle CN；大陆 CDN 未确认
-  - '+.netron.app' # 母公司及大陆 CDN 未确认
-  - '+.zyooo.com' # 母公司及大陆 CDN 未确认
-  - '+.siemens.com' # Siemens AG；大陆 CDN 未确认
-  - '+.rumdash.io' # 母公司及大陆 CDN 未确认
-  - '+.lockincomp.com' # 母公司及大陆 CDN 未确认
-  - '+.playanypage.com' # 母公司及大陆 CDN 未确认
-  - '+.tingyun.com' # 母公司及大陆 CDN 未确认
-  - '+.ampaeservices.com' # 母公司及大陆 CDN 未确认
-  - '+.pop2me.com' # 母公司及大陆 CDN 未确认
-  - '+.globalsign.com' # GMO GlobalSign Holdings K.K.；大陆 CDN 未确认
-  - '+.shiyifacaisalzc.com' # 母公司及大陆 CDN 未确认
-  - '+.kongregate.com' # Kongregate；大陆 CDN 未确认
-  - '+.play2048.co' # 母公司及大陆 CDN 未确认
-  - '+.equateplus.com' # 母公司及大陆 CDN 未确认
-  - '+.lancens.com' # 母公司及大陆 CDN 未确认
-  - '+.wangmoyu.com' # 母公司及大陆 CDN 未确认
-  - '+.toto.im' # 母公司及大陆 CDN 未确认
-  - '+.bootcdn.net' # BootCDN；国内开源项目 CDN（官方资料曾注明由又拍云提供节点）
-  - '+.ymmiyun.com' # 母公司及大陆 CDN 未确认
-  - '+.xfztgxt.com' # 母公司及大陆 CDN 未确认
-  - '+.mcsmanager.com' # MCSManager；大陆 CDN 未确认
-  - '+.139ylh.com' # 母公司及大陆 CDN 未确认
-  - '+.snssdk.com' # 字节跳动相关域名；大陆 CDN 未确认
-  - '+.ubixioe.com' # 母公司及大陆 CDN 未确认
-  - '+.tanwuya.com' # 母公司及大陆 CDN 未确认
-  - '+.qnapdemo.com' # QNAP Systems, Inc.；大陆 CDN 未确认
-  - '+.aizhantj.com' # 母公司及大陆 CDN 未确认
-  - '+.sztbkj.com' # 母公司及大陆 CDN 未确认
+  # 个人域名（Amaury）
+  - '+.amaury.eu.org'
+
+  # Sony PlayStation
+  - '+.dl.playstation.net'
+  - '+.dl.playstation.com'
+
+  # Cloudflare
+  - '+.cloudflareperf.com'
+  - '+.cloudflare-cn.com'
+  - '+.cf-ns.com'
+  - '+.cf-ns.net'
+  - '+.cf-ns.tech'
+
+  # BitTorrent / uTorrent
+  - '+.utorrent.com'
+
+  # Open-Meteo
+  - '+.open-meteo.com'
+
+  # Not a Tesla App
+  - '+.notateslaapp.com'
+
+  # Rockey Repo
+  - '+.rockey-repo.org'
+
+  # Adanxing
+  - '+.adanxing.com'
+
+  # Xiaomi
+  - '+.mmstat.com'
+
+  # 个推 / 每日互动
+  - '+.gepush.com'
+  - '+.igexin.com'
+
+  # umsns
+  - '+.umsns.com'
+
+  # aiclk
+  - '+.aiclk.com'
+
+  # 秒针系统
+  - '+.miaozhen.com'
+
+  # 1rtb
+  - '+.1rtb.com'
+
+  # 快手
+  - '+.kskwai.com'
+  - '+.kuaishouzt.com'
+
+  # 阿里巴巴
+  - '+.aliapp.org'
+  - '+.tanx.com'
+
+  # Synology / SynoCommunity
+  - '+.synology.com'
+  - '+.synocommunity.com'
+
+  # VoipRaider
+  - '+.voipraider.com'
+
+  # Effirst / 广州动景
+  - '+.effirst.com'
+
+  # MobTech
+  - '+.mob.com'
+
+  # dutils
+  - '+.dutils.com'
+
+  # Homeplus
+  - '+.homeplus.net.tw'
+
+  # Ookla
+  - '+.ooklaserver.net'
+  - '+.webtest.net'
+
+  # CDNST
+  - '+.cdnst.net'
+
+  # 1Panel / 飞致云
+  - '+.1panel.top'
+
+  # nmketang
+  - '+.nmketang.com'
+
+  # dumanwu
+  - '+.dumanwu.com'
+
+  # Banma
+  - '+.banmaapp.com'
+
+  # Hack.Chat
+  - '+.hack.chat'
+
+  # Milky Way Idle
+  - '+.milkywayidlecn.com'
+
+  # Netron
+  - '+.netron.app'
+
+  # zyooo
+  - '+.zyooo.com'
+
+  # Siemens
+  - '+.siemens.com'
+
+  # RumDash
+  - '+.rumdash.io'
+
+  # Lockin
+  - '+.lockincomp.com'
+
+  # PlayAnyPage
+  - '+.playanypage.com'
+
+  # Tingyun
+  - '+.tingyun.com'
+
+  # AMPAE Services
+  - '+.ampaeservices.com'
+
+  # Pop2me
+  - '+.pop2me.com'
+
+  # GMO GlobalSign
+  - '+.globalsign.com'
+
+  # shiyifacaisalzc
+  - '+.shiyifacaisalzc.com'
+
+  # Kongregate
+  - '+.kongregate.com'
+
+  # Play2048
+  - '+.play2048.co'
+
+  # EquatePlus
+  - '+.equateplus.com'
+
+  # Lancens
+  - '+.lancens.com'
+
+  # wangmoyu
+  - '+.wangmoyu.com'
+
+  # toto.im
+  - '+.toto.im'
+
+  # BootCDN
+  - '+.bootcdn.net'
+
+  # Ymmiyun
+  - '+.ymmiyun.com'
+
+  # xfztgxt
+  - '+.xfztgxt.com'
+
+  # MCSManager
+  - '+.mcsmanager.com'
+
+  # 139云链
+  - '+.139ylh.com'
+
+  # 字节跳动
+  - '+.snssdk.com'
+
+  # ubixioe
+  - '+.ubixioe.com'
+
+  # tanwuya
+  - '+.tanwuya.com'
+
+  # QNAP
+  - '+.qnapdemo.com'
+
+  # aizhantj
+  - '+.aizhantj.com'
+
+  # sztbkj
+  - '+.sztbkj.com
