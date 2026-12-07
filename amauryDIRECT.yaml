@@ -10,7 +10,7 @@ payload:
   - '+.milkywayidlecn.com'
 
   # bytedance
-  - '+.byteintlapi.com'
+#  - '+.byteintlapi.com'
 
   # certificate
   - '+.lencr.org'
@@ -45,5 +45,3 @@ payload:
   # posthog
   - '+.posthog.com'
 
-
-  
