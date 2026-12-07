@@ -42,6 +42,7 @@ payload:
   - '+.microsoft.com'
   - '+.bing.com'
   - '+.office.com'
+  - '+.skype.com'
 
   # google
   - '+.android.com'
