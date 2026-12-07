@@ -12,6 +12,7 @@ payload:
   # bytedance
   - '+.byteintlapi.com'
   - '+.dola.com'
+  - '+.snssdk.com'
 
   # certificate
   - '+.lencr.org'
