@@ -38,6 +38,7 @@ payload:
   - '+.apple.com'
   - '+.icloud.com'
   - '+.apple.news'
+  - '+.edge.apple'
 
   # apple calendar
   - '+.weather-in-calendar.com'
