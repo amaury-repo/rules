@@ -24,6 +24,7 @@ payload:
   
     # apple
   - '+.push.apple.com'
+  - '+.icloud.com'
 
     # microsoft
   - '+.g.live.com'
