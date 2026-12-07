@@ -49,6 +49,9 @@ payload:
   # cloudflare
   - '+.cloudflare.com'
 
+  # alibaba
+  - '+.aliapp.org'
+
   # posthog
   - '+.posthog.com'
 
