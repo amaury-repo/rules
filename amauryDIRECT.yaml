@@ -50,6 +50,7 @@ payload:
   - '+.bing.com'
   - '+.office.com'
   - '+.skype.com'
+  - '+.cloud.microsoft'
 
   # ublock
   - '+.ublockorigin.pages.dev'
