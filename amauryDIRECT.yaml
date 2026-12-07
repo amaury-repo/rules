@@ -54,6 +54,7 @@ payload:
 
   # ublock
   - '+.ublockorigin.pages.dev'
+  - '+.ublockorigin.github.io'
 
   # google
   - '+.android.com'
