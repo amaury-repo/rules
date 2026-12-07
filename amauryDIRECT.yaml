@@ -19,6 +19,8 @@ payload:
     # conviva
   - '+.conviva.com'
   
-    # china g
+    # chinag
   - '+.rockey-repo.org'
   
+    # apple
+  - '+.push.apple.com'
