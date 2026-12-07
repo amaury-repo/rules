@@ -10,71 +10,17 @@ payload:
   - '+.milkywayidlecn.com'
 
   # bytedance
-  - '+.byteintlapi.com'
-  - '+.dola.com'
   - '+.snssdk.com'
   - '+.kuaishouzt.com'
 
   # jd
   - '+.jddebug.com'
-
-  # certificate
-  - '+.lencr.org'
-  - '+.digicert.com'
-  - '+.globalsign.com'
-  - '+.ocsp-certum.com'
-
-  # dns
-  - '+.nip.io'
-  - '+.sslip.io'
-
-  # conviva
-  - '+.conviva.com'
   
   # chinag
   - '+.rockey-repo.org'
-  
-  # apple
-  - '+.apple.com'
-  - '+.icloud.com'
-  - '+.apple.news'
-  - '+.edge.apple'
-  - '+.cdn-apple.com'
-
-  # apple calendar
-  - '+.weather-in-calendar.com'
-  - '+.metowolf.com'
-
-  # microsoft
-  - '+.windows.com'
-  - '+.live.com'
-  - '+.microsoft.com'
-  - '+.bing.com'
-  - '+.office.com'
-  - '+.skype.com'
-  - '+.cloud.microsoft'
-
-  # ublock
-  - '+.ublockorigin.pages.dev'
-  - '+.ublockorigin.github.io'
 
   # jandan
   - '+.wangmoyu.com'
-
-  # google
-  - '+.android.com'
-
-  # cloudflare
-  - '+.cloudflare.com'
-
-  # geekuninstaller
-  - '+.geekuninstaller.com'
-
-  # alibaba
-  - '+.aliapp.org'
-
-  # posthog
-  - '+.posthog.com'
 
   # bluestacks
   - '+.bluestacks.com'
@@ -82,9 +28,3 @@ payload:
   # banmaapp
   - '+.banmaapp.com'
 
-  # voip
-  - '+.voipstunt.com'
-
-  # ad
-  - '+.anythinktech.com'
-  - '+.statisticslinks.com'
