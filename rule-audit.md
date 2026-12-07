@@ -2,6 +2,8 @@
 
 核查日期：2026-12-07
 
+本次更新：2026-12-07
+
 ## 范围与判读
 
 本次对照仓库中的 `amauryPROXY.yaml`（19 条自定义域名）和 `amauryDIRECT.yaml`（91 条自定义域名）与配置所引用的外部规则集。下文记录核查摘要中列出的全部重叠项，并将不同策略与相同策略分别列明。域名规则可能按后缀匹配，因此某条外部规则中的子域名也可能被自定义父域名覆盖。
@@ -46,6 +48,33 @@
 
 按配置顺序假设，自定义 `DIRECT` 规则优先；是否应如此取决于用户希望采用的实际分流策略。
 
+## 自定义直连与后续直连规则集的完整重复清单
+
+以下仅列出自定义 `amauryDIRECT.yaml` 与配置中排在其后的 **DIRECT** 规则集之间的重叠。左侧为自定义父域名，右侧列出后续规则集内实际匹配的域名条目；后缀匹配意味着这些后续条目会落入同一自定义直连域名范围。规则集数据版本未随本次上下文提供，清单依据本次已核查结果整理。
+
+### `category-ads-all`（DIRECT）
+
+- `unity3d.com`：`analytics.cloud.unity3d.com`、`cdp.cloud.unity3d.com`、`config.uca.cloud.unity3d.com`、`iads.unity3d.com`、`perf-events.cloud.unity3d.com`、`perf.cloud.unity3d.com`、`prd-lender.cdp.internal.unity3d.com`、`unityads.unity3d.com`。
+- `snssdk.com`：`bds.snssdk.com`、`extlog.snssdk.com`、`i.snssdk.com`、`mcs.snssdk.com`、`pangolin-hl.snssdk.com`、`pangolin-lf.snssdk.com`、`pangolin-lq.snssdk.com`、`pangolin.snssdk.com`。
+
+### `cn`（DIRECT）
+
+- `cloudflareperf.com`、`cloudflare-cn.com`、`cf-ns.com`、`cf-ns.net`、`cf-ns.tech`（各自同域匹配）。
+- `dl.playstation.net`：`gs2.ww.prod.dl.playstation.net`、`gst.prod.dl.playstation.net`、`sgst.prod.dl.playstation.net`、`vulcan.dl.playstation.net`。
+- `tripcdn.com`、`wskwai.com`、`amd.com`、`yangcongxueyuan.com`、`oracle.com`（各自同域匹配）。
+
+### `apple`（DIRECT）
+
+自定义 `akadns.net` 命中：`apple-support.akadns.net`、`apple.com.akadns.net`、`cdn-apple.com.akadns.net`、`courier-push-apple.com.akadns.net`、`icloud.com.akadns.net`、`itunes-apple.com.akadns.net`、`ls-apple.com.akadns.net`、`origin-apple.com.akadns.net`、`push-apple.com.akadns.net`。
+
+### `apple-cn`（DIRECT）
+
+自定义 `akadns.net` 命中：`adcdownload.apple.com.akadns.net`、`bag-cdn.itunes-apple.com.akadns.net`、`cds.apple.com.akadns.net`、`cl1-cdn.origin-apple.com.akadns.net`、`cl2.apple.com.edgekey.net.globalredir.akadns.net`、`cl3-cdn.origin-apple.com.akadns.net`、`cl4-cdn.origin-apple.com.akadns.net`、`cl5-cdn.origin-apple.com.akadns.net`、`clientflow.apple.com.akadns.net`、`configuration.apple.com.akadns.net`、`dd-cdn.origin-apple.com.akadns.net`、`gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net`、`gspe19-2-cn-ssl.ls-apple.com.akadns.net`、`gspe19-cn.ls-apple.com.akadns.net`、`images.apple.com.edgekey.net.globalredir.akadns.net`、`init-p01md-lb.push-apple.com.akadns.net`、`init-p01st-lb.push-apple.com.akadns.net`、`init-s01st-lb.push-apple.com.akadns.net`、`iphone-ld.origin-apple.com.akadns.net`、`is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net`、`itunes-apple.com.akadns.net`、`mesu-cdn.apple.com.akadns.net`、`mesu-china.apple.com.akadns.net`、`oscdn.origin-apple.com.akadns.net`、`prod-support.apple-support.akadns.net`、`stocks-sparkline-lb.apple.com.akadns.net`、`store.apple.com.edgekey.net.globalredir.akadns.net`、`store.storeimages.apple.com.akadns.net`、`support-china.apple-support.akadns.net`、`swcatalog-cdn.apple.com.akadns.net`、`swdist.apple.com.akadns.net`、`swscan-cdn.apple.com.akadns.net`、`updates-http.cdn-apple.com.akadns.net`、`valid.origin-apple.com.akadns.net`、`weather-data.apple.com.akadns.net`、`www.apple.com.edgekey.net.globalredir.akadns.net`。
+
+### `microsoft`（DIRECT）
+
+自定义 `akadns.net` 命中：`skype-edf.akadns.net`、`skypedata.akadns.net`。
+
 ## 策略相同的重复项
 
 ### 自定义 `DIRECT` 与 `category-ads-all`（均为直连）
@@ -83,4 +112,5 @@
 ## 结论与限制
 
 上述完整核查清单来自本次对话中的规则比对结果；当前可见的核查记录未提供所有外部规则集文件的固定版本或下载快照，因此该清单不应被理解为对外部规则集未来版本的永久结论。规则重叠本身不能证明域名有中国节点、国内可访问或下载一定应直连；这些需依据实际节点、网络与下载地址另行验证。Shadowrocket 对 Mihomo YAML 的兼容与实际生效状态也未验证。
+
 
