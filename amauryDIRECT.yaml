@@ -42,6 +42,9 @@ payload:
   - '+.bing.com'
   - '+.office.com'
 
+  # google
+  - '+.android.com'
+
   # cloudflare
   - '+.cloudflare.com'
 
