@@ -49,7 +49,7 @@ payload:
   - '+.office.com'
   - '+.skype.com'
 
-  # ublockorigin
+  # ublock
   - '+.ublockorigin.pages.dev'
 
   # google
