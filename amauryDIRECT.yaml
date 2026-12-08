@@ -1,6 +1,6 @@
 payload:
-  # personal
-  - '+.amaury.eu.org'
+  # eu.org
+  - '+.eu.org'
 
   # playStation
   - '+.dl.playstation.net'
