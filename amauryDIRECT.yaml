@@ -29,3 +29,5 @@ payload:
   # banmaapp
   - '+.banmaapp.com'
 
+  # kongregate
+  - '+.kongregate.com'
