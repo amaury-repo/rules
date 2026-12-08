@@ -12,6 +12,7 @@ payload:
   # bytedance
   - '+.snssdk.com'
   - '+.kuaishouzt.com'
+  - '+.byteintlapi.com'
 
   # jd
   - '+.jddebug.com'
