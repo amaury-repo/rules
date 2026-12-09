@@ -1,6 +1,6 @@
 payload:
-  # eu.org
-  - '+.eu.org'
+  # amaury.eu.org
+  - '+.amaury.eu.org'
 
   # playStation
   - '+.dl.playstation.net'
@@ -12,7 +12,6 @@ payload:
   # bytedance
   - '+.snssdk.com'
   - '+.kuaishouzt.com'
-  - '+.byteintlapi.com'
 
   # jd
   - '+.jddebug.com'
@@ -28,6 +27,3 @@ payload:
 
   # banmaapp
   - '+.banmaapp.com'
-
-  # kongregate
-  - '+.kongregate.com'
