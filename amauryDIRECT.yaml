@@ -13,6 +13,7 @@ payload:
   - '+.snssdk.com'
   - '+.kuaishouzt.com'
   - '+.byteintlapi.com'
+  - '+.byteoversea.com'
 
   # jd
   - '+.jddebug.com'
