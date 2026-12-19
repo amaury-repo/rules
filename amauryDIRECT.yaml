@@ -29,3 +29,6 @@ payload:
 
   # banmaapp
   - '+.banmaapp.com'
+
+  # nmketang
+  - '+.nmketang.com'
