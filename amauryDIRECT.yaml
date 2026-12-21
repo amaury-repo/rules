@@ -14,9 +14,13 @@ payload:
   - '+.kuaishouzt.com'
   - '+.byteintlapi.com'
   - '+.byteoversea.com'
+  - '+.dola.com'
 
   # apple
-  - '+.push.apple.com'
+  - '+.apple.com'
+  - '+.icloud.com'
+  - '+.metowolf.com'
+  - '+.icloud.com'
   
   # jd
   - '+.jddebug.com'
