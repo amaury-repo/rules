@@ -15,6 +15,9 @@ payload:
   - '+.byteintlapi.com'
   - '+.byteoversea.com'
 
+  # apple
+  - '+.push.apple.com'
+  
   # jd
   - '+.jddebug.com'
   
