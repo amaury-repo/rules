@@ -18,6 +18,7 @@ payload:
 
   # apple
   - '+.45-courier2.push.apple.com'
+  - '+.p29-buy.itunes.apple.com'
   - '+.icloud.com'
   - '+.metowolf.com'
   - '+.icloud.com'
