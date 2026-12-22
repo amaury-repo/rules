@@ -17,10 +17,11 @@ payload:
   - '+.dola.com'
 
   # apple
-  - '+.45-courier2.push.apple.com'
-  - '+.22-courier2.push.apple.com'
   - '+.9-courier2.push.apple.com'
+  - '+.22-courier2.push.apple.com'
   - '+.31-courier2.push.apple.com'
+  - '+.33-courier2.push.apple.com'
+  - '+.45-courier2.push.apple.com'
   - '+.p29-buy.itunes.apple.com'
   - '+.speedysub.itunes.apple.com'
   - '+.kt-prod.ess.apple.com'
