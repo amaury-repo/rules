@@ -2,6 +2,10 @@ payload:
   # amaury.eu.org
   - '+.amaury.eu.org'
 
+  # vps
+  - '+.wap.ac'
+  - '+.lisahost.com'
+  
   # playStation
   - '+.dl.playstation.net'
   - '+.dl.playstation.com'
