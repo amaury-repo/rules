@@ -43,3 +43,7 @@ payload:
 
   # joyso
   - '+.joyso.ai'
+
+  # aerial
+  - '+.aerial.qust.me'
+  - '+.api.open-meteo.com'
