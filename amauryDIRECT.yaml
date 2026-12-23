@@ -19,13 +19,6 @@ payload:
   - '+.byteintlapi.com'
   - '+.byteoversea.com'
   - '+.dola.com'
-
-  # apple
-  - '+.apple.com'
-  - '+.icloud.com'
-  - '+.apple.news'
-  - '+.metowolf.com'
-  - '+.weather-in-calendar.com'
   
   # jd
   - '+.jddebug.com'
