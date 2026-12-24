@@ -12,6 +12,7 @@ payload:
 
   # milkywayidle
   - '+.milkywayidlecn.com'
+  - '+.kongregate.com'
 
   # bytedance
   - '+.snssdk.com'
