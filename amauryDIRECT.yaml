@@ -5,6 +5,7 @@ payload:
   # vps
   - '+.wap.ac'
   - '+.lisahost.com'
+  - '+.bytevirt.com'
   
   # playStation
   - '+.dl.playstation.net'
