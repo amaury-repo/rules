@@ -10,6 +10,9 @@ payload:
   - '+.dl.playstation.net'
   - '+.dl.playstation.com'
 
+  # steam
+  - '+.steamcontent.com'
+
   # milkywayidle
   - '+.milkywayidlecn.com'
   - '+.kongregate.com'
