@@ -12,6 +12,10 @@ payload:
 
   # steam
   - '+.steamcontent.com'
+  - '+.steamusercontent.com'
+  - '+.steamcdn-a.akamaihd.net'
+  - '+.cm.steampowered.com'
+  - '+.steamserver.net'
 
   # milkywayidle
   - '+.milkywayidlecn.com'
