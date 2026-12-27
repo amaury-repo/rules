@@ -42,6 +42,9 @@ payload:
   # nmketang
   - '+.nmketang.com'
 
+  # leyz
+  - '+.leyz.top'
+  
   # unknown
   - '+.joyso.ai'
   - '+.jivosite.com'
