@@ -44,6 +44,9 @@ payload:
 
   # zyooo
   - '+.zyooo.com'
+
+  # leyz
+  - '+.leyz.top'
   
   # unknown
   - '+.joyso.ai'
