@@ -6,7 +6,7 @@ payload:
   # - '+.wap.ac'
   # - '+.lisahost.com'
   
-  # playStation
+  # playstation
   - '+.dl.playstation.net'
   - '+.dl.playstation.com'
 
@@ -16,6 +16,9 @@ payload:
   # milkywayidle
   - '+.milkywayidlecn.com'
   - '+.kongregate.com'
+
+  # tailscale
+  - '+.tailscale.com'
 
   # bytedance
   - '+.snssdk.com'
