@@ -17,9 +17,6 @@ payload:
   - '+.milkywayidlecn.com'
   - '+.kongregate.com'
 
-  # tailscale
-  - '+.tailscale.com'
-
   # bytedance
   - '+.snssdk.com'
   - '+.kuaishouzt.com'
